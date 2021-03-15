@@ -22,19 +22,43 @@ First, we need to define what do we need to create an image. We must have a **Do
 
 ![Needed files](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/needed_image.png)
 
-
-
 Our DockerFile looks like:
 ![DockerFile](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/dockerfile.png)
 
+And the seqClass.py is defined as:
 
+![seqClass.py](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/seqClass.png)
 
+We may be careful with the indentation in the script, avoiding merging spaces and tabs because otherwise when creating the image we can obtain errors _(TabError: inconsistent use of tabs and spaces in indentation)_.
 
-`docker build -t _image_`: where _image_ in our case is **imagepy**
+Once we have defined these files, we can proceed creating the image:
 
-This image is created from the seqClass.py that we copy from the folder teaching to the directory **exercises** within teaching folder.
+`docker build -t imagepy`: this image is created from the seqClass.py that we copy from the folder teaching to the directory **exercises** within teaching folder.
 
-## Check that the script can be runned within the corresponding container
+We can also run the image and see what it contains:
+
+`docker run imagepy ls`: the folder exercises has been created.
+
+![Running Image](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/runImage.png)
+
+Our image has been created. The container can be accessed by typing the next code:
+
+`docker ps -a`: we can obtain the container ID, immage name, commands used, time of creation and status of the containet.
+
+## Check that the script can be runned within the corresponding container 
+
+To run the script within the container, we may interactively run the image:
+
+`docker run -it imagepy`: we are inside the container.
+
+![Interactively Run](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/Runinteractive.png)
+
+To run the script we use the following command:
+
+`./exercises/seqClass.py -s "ACTGGTC" > sequencesClass.txt`: we are executing the script inside the folder exercises by using the **./** and we are indicating that the motifi whose origin we want to know is the one defined by the bases "ACTGGTC", after indicating **-s**.
+We save the output in a **.txt** file. 
+
+![Run Script](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/RunScript.png)
 
 ## Upload the image to DockerHub
 
