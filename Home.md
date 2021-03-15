@@ -18,6 +18,21 @@ Let's start!
 
 ## How to create an image of a python script
 
+First, we need to define what do we need to create an image. We must have a **Dockerfile** containing the instructions (symple syntax) of what has to be done. Each instruction in this file creates a layer in the image. Moreover, we need the file from which we want to get an image, in our case a script of python called **seqClass.py**:
+
+
+
+
+Our DockerFile looks like:
+
+
+
+
+
+`docker build -t _image_`: where _image_ in our case is **imagepy**
+
+This image is created from the seqClass.py that we copy from the folder teaching to the directory **exercises** within teaching folder.
+
 ## Check that the script can be runned within the corresponding container
 
 ## Upload the image to DockerHub
