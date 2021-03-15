@@ -25,7 +25,7 @@ First, we need to define what do we need to create an image. We must have a **Do
 
 
 Our DockerFile looks like:
-
+![DockerFile](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/dockerfile.png)
 
 
 
