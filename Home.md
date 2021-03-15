@@ -62,11 +62,33 @@ We save the output in a **.txt** file.
 
 ## Upload the image to DockerHub
 
+First, we sign up in DockerHub by visiting the wab page: [https://hub.docker.com/](https://hub.docker.com/)
 
+I obtain my username: 21604pgs and define my password.
 
+Once we have done this, we can upload the image to DockerHub.
 
+To do it, the image must be named as _username/repository:tag_, which means that:
+* username= 21604pgs (username for DockerHub)
+* repository= teaching
+* tag: by default, latest
 
+The code to change the name is the next:
 
+`docker tag imagepy 21604pgs/teaching:latest`: we have already copied the imagepy to an object 21604pgs/teaching.
 
+![CopyImage](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/copyImage.png)
+
+Finally, we can push it to DockerHub:
+
+`docker push 21604pgs/teaching:latest`: we upload the image to DockerHub.
+
+![PushImage](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/push.png)
+
+The final result we can observe in DockerHub is the next one:
+
+![FinalRepo](https://raw.githubusercontent.com/PatiGenius/docker_HandsOn/master/FinalResult.png)
+
+We can also connect DockerHub and Github and build a deploy key. 
 
 For more details about DockerHub and the **teaching** repository that has been created, you can visit [My Docker Profile ](https://hub.docker.com/repository/docker/21604pgs/teaching)
