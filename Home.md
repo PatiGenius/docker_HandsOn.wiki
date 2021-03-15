@@ -29,4 +29,4 @@ Let's start!
 
 
 
-For more details about DockerHub, you can visit [My Docker Profile ](https://hub.docker.com/repository/docker/21604pgs/teaching)
+For more details about DockerHub and the **teaching** repository that has been created, you can visit [My Docker Profile ](https://hub.docker.com/repository/docker/21604pgs/teaching)
