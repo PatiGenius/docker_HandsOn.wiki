@@ -16,6 +16,10 @@ We describe the main steps in three different sections where we combine both cod
 
 Let's start!
 
+
+***
+
+
 ## How to create an image of a python script
 
 First, we need to define what do we need to create an image. We must have a **Dockerfile** containing the instructions (symple syntax) of what has to be done. Each instruction in this file creates a layer in the image. Moreover, we need the file from which we want to get an image, in our case a script of python called **seqClass.py**:
